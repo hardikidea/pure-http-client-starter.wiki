@@ -29,3 +29,10 @@ terraform init
 terraform validate
 terraform apply
 ```
+
+
+```bash
+make infra-dev
+make infra-stage
+make infra-prod
+```
